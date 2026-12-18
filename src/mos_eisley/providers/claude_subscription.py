@@ -234,6 +234,24 @@ def parse_result(raw: bytes, request: ModelRequest) -> ModelResponse:
                         observed_system_subtype="thinking_tokens",
                     )
                 progress_events += 1
+            elif kind == "system" and event.get("subtype") == "commands_changed":
+                identifier = event.get("uuid")
+                if (
+                    not initialized
+                    or event.get("session_id") != session
+                    or not isinstance(identifier, str)
+                    or not 1 <= len(identifier) <= 200
+                    or set(event)
+                    != {"type", "subtype", "session_id", "uuid", "commands"}
+                    or event.get("commands") != []
+                    or progress_events >= 4096
+                ):
+                    raise ClaudeProtocolError(
+                        "commands_metadata",
+                        observed_event="system",
+                        observed_system_subtype="commands_changed",
+                    )
+                progress_events += 1
             elif kind == "rate_limit_event":
                 info = event.get("rate_limit_info")
                 selected = event.get("session_id")
@@ -416,6 +434,9 @@ class ClaudeSubscriptionClient:
             request.provider != PROVIDER
             or resolved.substituted
             or request.tools
+            or type(request.max_output_tokens) is not int
+            or resolved.spec.max_output_tokens is None
+            or not 1 <= request.max_output_tokens <= resolved.spec.max_output_tokens
             or any(
                 not isinstance(block, TextBlock)
                 for turn in request.turns
@@ -458,6 +479,7 @@ class ClaudeSubscriptionClient:
                     "request_sha256": hashlib.sha256(
                         canonical_bytes(request)
                     ).hexdigest(),
+                    "native_max_output_tokens": request.max_output_tokens,
                     "billing_verified": False,
                 },
             )
@@ -504,7 +526,14 @@ class ClaudeSubscriptionClient:
                 )
                 if self.dispatch_guard is not None:
                     self.dispatch_guard()
-                write_receipt(directory, "dispatch.json", {"state": "dispatch_started"})
+                write_receipt(
+                    directory,
+                    "dispatch.json",
+                    {
+                        "state": "dispatch_started",
+                        "native_max_output_tokens": request.max_output_tokens,
+                    },
+                )
                 process_started = time.monotonic()
                 event_progress = ClaudeEventObserver(
                     lambda raw: parse_result(raw, request)
@@ -517,6 +546,7 @@ class ClaudeSubscriptionClient:
                         data=payload,
                         timeout=self.timeout,
                         stdout_observer=event_progress.observe,
+                        claude_max_output_tokens=request.max_output_tokens,
                     )
                 except ProviderError as error:
                     if (

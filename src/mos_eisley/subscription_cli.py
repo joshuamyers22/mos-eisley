@@ -19,6 +19,7 @@ from mos_eisley.providers.codex_subscription import (
     select_client,
     status,
 )
+from mos_eisley.subscription_authorization import subscription_registry
 
 
 def add_command(add_parser: Callable[..., argparse.ArgumentParser]) -> None:
@@ -191,6 +192,13 @@ def run_command(args: argparse.Namespace) -> int:
             turns=(Turn(role="user", blocks=(TextBlock(text=prompt),)),),
             max_output=args.max_output_bytes + 2000,
             max_text_output_bytes=args.max_output_bytes,
+            max_output_tokens=(
+                subscription_registry()
+                .resolve(args.provider, args.model, args.effort)
+                .spec.max_output_tokens
+                if claude
+                else None
+            ),
         )
         adapter: ModelClient = (
             ClaudeSubscriptionClient if claude else CodexSubscriptionClient

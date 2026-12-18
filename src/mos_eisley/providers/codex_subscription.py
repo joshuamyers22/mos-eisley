@@ -230,7 +230,13 @@ async def invoke(
     timeout: float = 15,
     output_limit: int = MAX_EVENTS,
     stdout_observer: Callable[[bytes, int], None] | None = None,
+    claude_max_output_tokens: int | None = None,
 ) -> tuple[int, bytes, bytes]:
+    if claude_max_output_tokens is not None and (
+        type(claude_max_output_tokens) is not int
+        or not 1 <= claude_max_output_tokens <= 8192
+    ):
+        raise ValueError("Claude native output limit must be an integer in 1..8192")
     if os.name != "posix":
         raise NativeProcessError(
             "unsupported_platform", "This subscription client requires macOS or Linux"
@@ -238,6 +244,10 @@ async def invoke(
     environment = {
         key: value for key, value in os.environ.items() if key in CLIENT_ENVIRONMENT
     }
+    if claude_max_output_tokens is not None:
+        # Derived from an admitted request, never from caller exports. This fresh
+        # mapping is private to this invocation; other clients retain filtering.
+        environment["CLAUDE_CODE_MAX_OUTPUT_TOKENS"] = str(claude_max_output_tokens)
     try:
         process = await asyncio.create_subprocess_exec(
             str(executable),
