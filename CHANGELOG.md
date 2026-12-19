@@ -4,6 +4,19 @@ Notable changes are recorded here using semantic versioning.
 
 ## Unreleased
 
+## 0.1.0-rc.18 — qualification candidate
+
+- Propagate each admitted Claude output-token limit through the native child's
+  `CLAUDE_CODE_MAX_OUTPUT_TOKENS`; reject missing/invalid limits before dispatch
+  and record the exact value in request/dispatch receipts. Ambient exports cannot
+  override the request or leak controls into other invocations.
+- Preserve response, token, schema, usage and no-replay checks. Admit only bounded,
+  session-matched empty `commands_changed` metadata from the pinned client;
+  nonempty command inventories and unknown events remain inadmissible.
+- Exercise pinned Claude 2.1.283 against isolated synthetic loopback responses at
+  two limits, including over-budget and truncated-JSON refusal. Signed candidate
+  acceptance and a freshly approved memory-workflow qualification remain required.
+
 ## 0.1.0-rc.16 — qualification candidate
 
 - Bound the asset-heavy ten-release preview inventory separately from signed
