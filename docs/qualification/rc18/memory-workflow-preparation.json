@@ -1,0 +1,196 @@
+{
+  "client_pins": {
+    "anthropic_subscription": {
+      "sha256": "d8cb1e5c79684cc12a8bfc813e3a2073406921b6245744b3009be3ab5651d21e",
+      "version": "2.1.283"
+    },
+    "openai_subscription": {
+      "sha256": "8813367285524ac798dd96d1b071aea30d58708c7226fd236cd275cf1cfdee31",
+      "version": "0.163.0"
+    }
+  },
+  "compiled_controls": {
+    "billing_verified": false,
+    "checks": [
+      {
+        "ambient_overrides_filtered": true,
+        "case": "complete",
+        "native_control": 8192,
+        "passed": true,
+        "real_provider_calls": 0
+      },
+      {
+        "ambient_overrides_filtered": true,
+        "case": "over_budget",
+        "native_control": 8192,
+        "passed": true,
+        "real_provider_calls": 0
+      }
+    ],
+    "official_native_inference_calls": 0,
+    "scope": "signed_compiled_cli_with_synthetic_native_clients",
+    "status": "passed"
+  },
+  "completed_steps": [
+    "signature-install",
+    "compiled-controls",
+    "native-readiness",
+    "signed-worker",
+    "request-metadata",
+    "offline-memory-consent",
+    "snapshot-preflight",
+    "sqlite-preflight"
+  ],
+  "controller_sha256": {
+    "request_contract.py": "9dc4e8cf2f095f3aa1f8ecb8f29134c8a9b0312e729d08423dbd94f67ee619e9",
+    "run_workflow.py": "066b718f93e16dc7a344a49a38d1a11565d4e242262c27ad9ae2bde86073dc84",
+    "workflow_audit.py": "822794b08d860040ac887d636d19abb87196248f80da3d373362b881960160eb",
+    "workflow_base.py": "8b281a523bf153fed36d4f17f651876630720749650ddc1e2061cbb93b6ec664",
+    "workflow_campaign.py": "9e270177b96069d74c9aa101f2c1dac00ede9334887404c9cb12b82631d80455",
+    "workflow_supervisor.py": "fe805b44f95eff443172d96aaa3e472506a3df11b969e127badecc2b08e427fa"
+  },
+  "environment_sha256": "07931676bb30508ce4f2c5982d65bff2c25ead0194c3dc9cb61fba1b09d85e12",
+  "limits": {
+    "api_fallback": false,
+    "automatic_retries": 0,
+    "billing_verified": false,
+    "campaign_seconds": 2700,
+    "coding_aggregate_input_bytes": 1000000,
+    "coding_aggregate_output_bytes": 500000,
+    "coding_wall_seconds": 1200,
+    "combined_campaign_seconds": 3600,
+    "max_input_bytes": 128000,
+    "max_native_invocations": 14,
+    "max_output_text_bytes": 16000,
+    "max_output_tokens": 8192,
+    "maximum_approval_seconds": 3600,
+    "per_native_timeout_seconds": 120,
+    "planned_native_invocations": 12,
+    "response_repairs": 0
+  },
+  "offline_checks": {
+    "checks": [
+      {
+        "backend": "snapshot",
+        "installed_recorded_memory_and_cold_resume": "passed",
+        "real_live_root_absent": true
+      },
+      {
+        "backend": "sqlite",
+        "installed_recorded_memory_and_cold_resume": "passed",
+        "real_live_root_absent": true
+      },
+      {
+        "approval_guard": "packet_sha256",
+        "status": "refused_without_grant_or_provider_access"
+      },
+      {
+        "approval_guard": "owner_uid",
+        "status": "refused_without_grant_or_provider_access"
+      },
+      {
+        "approval_guard": "candidate_source",
+        "status": "refused_without_grant_or_provider_access"
+      },
+      {
+        "approval_guard": "allow_data_transfer",
+        "status": "refused_without_grant_or_provider_access"
+      },
+      {
+        "approval_guard": "allow_subscription_usage",
+        "status": "refused_without_grant_or_provider_access"
+      },
+      {
+        "approval_guard": "accept_unverified_billing_and_native_retries",
+        "status": "refused_without_grant_or_provider_access"
+      },
+      {
+        "approval_guard": "expires_at",
+        "status": "refused_without_grant_or_provider_access"
+      }
+    ],
+    "full_fake_live_workflow_rehearsal": false,
+    "provider_calls": 0,
+    "real_grants": 0,
+    "status": "passed"
+  },
+  "old_closed_rc17_folders_verified_unchanged": {
+    "harness": {
+      "files": 4,
+      "unchanged": true
+    },
+    "live-snapshot-e837b584a9e6": {
+      "files": 91,
+      "unchanged": true
+    },
+    "owner-approved-restored-workflow": {
+      "files": 5,
+      "unchanged": true
+    },
+    "owner-approved-workflow": {
+      "files": 5,
+      "unchanged": true
+    },
+    "requests": {
+      "files": 8,
+      "unchanged": true
+    },
+    "restored-live-snapshot-e1e909d63e9f": {
+      "files": 91,
+      "unchanged": true
+    }
+  },
+  "provider_calls": 0,
+  "publication_authorized": false,
+  "real_grants_created": 0,
+  "release_run_id": 50419394888,
+  "requests": [
+    {
+      "backend": "snapshot",
+      "maximum_invocations": 14,
+      "planned_invocations": 12,
+      "provider_calls": 0,
+      "real_grants": 0,
+      "request_id": "R18-MEMORY-WORKFLOW-SNAPSHOT-48bb721d8804",
+      "sha256": "924b4b3c360dbc42eaec3806164ff2c7d4cf59e1888c7068043d989a303e84b7"
+    },
+    {
+      "backend": "sqlite",
+      "maximum_invocations": 14,
+      "planned_invocations": 12,
+      "provider_calls": 0,
+      "real_grants": 0,
+      "request_id": "R18-MEMORY-WORKFLOW-SQLITE-2a3849e44d5d",
+      "sha256": "e6e0918beddbd404a874ea091af6a92e59e23d46897bed8785b387eec7ebe9df"
+    }
+  ],
+  "signed_candidate": {
+    "archive_sha256": "652ea271657bbeb65823755186347359deff90d496384fb802713ae40f17cdf3",
+    "archive_verified": true,
+    "artifact_id": 17286054403,
+    "artifact_zip_sha256": "a60ac8252dbf4bc7c0db5d69b8dfb662cfeead703ae6f2557b89959c7a0a1214",
+    "bootstrap_sha256": "99ddcb9d3edb1b327e47590ac0de9b2e7f9c878d09ce00b6e0a4edd78f0f3afd",
+    "host_python_node_on_path": false,
+    "intel_signed_qualification": "cancelled",
+    "isolated_install": true,
+    "metadata_sha256": "67984d4ca1db4f90c61376c40d19ad5335fd67298cdc8c26c8a991a6695db2e2",
+    "native_sha256": "ee3f6777d95b8003826d75318db52625b69636d2810ec75c9f70362f405ef262",
+    "provider_calls": 0,
+    "publication_authorized": false,
+    "publication_job": "skipped",
+    "publisher_signature_verified": true,
+    "release_run_conclusion": "cancelled",
+    "release_run_id": 50419394888,
+    "runtime_files_match": 419,
+    "source_commit": "271f89718d36de5b4f500d35648ef87dd26483b1",
+    "status": "passed",
+    "storage_epoch": 2,
+    "target_mac_private_replay": "success",
+    "target_mac_signed_qualification": "success",
+    "version": "0.1.0-rc.18"
+  },
+  "source": "271f89718d36de5b4f500d35648ef87dd26483b1",
+  "status": "prepared_awaiting_exact_owner_inference_approval",
+  "tag": "v0.1.0-rc.18",
+  "worker_image": "sha256:3f91ca3db5493ff2ca96db760c42de4f1b12d7a51115ad69c0278c055fd222d2"
+}

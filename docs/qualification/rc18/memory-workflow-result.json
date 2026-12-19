@@ -1,0 +1,335 @@
+{
+  "api_fallback": false,
+  "approval_records": {
+    "snapshot": {
+      "accept_unverified_billing_and_native_retries": true,
+      "allow_data_transfer": true,
+      "allow_subscription_usage": true,
+      "approved_at": "2026-12-19T12:43:52.354627+00:00",
+      "candidate_source": "271f89718d36de5b4f500d35648ef87dd26483b1",
+      "expires_at": "2026-12-19T13:43:52.354627+00:00",
+      "owner_uid": 501,
+      "packet_sha256": "924b4b3c360dbc42eaec3806164ff2c7d4cf59e1888c7068043d989a303e84b7",
+      "publication_authorized": false,
+      "record_sha256": "85544fcbf9ec374c45f1bd4e9381be442b78459e17b5dd87aa4a95d12734a0fa",
+      "timestamp_semantics": "operator observation and recording of received approval; not a signed user-message timestamp"
+    },
+    "sqlite": {
+      "accept_unverified_billing_and_native_retries": true,
+      "allow_data_transfer": true,
+      "allow_subscription_usage": true,
+      "approved_at": "2026-12-19T12:43:52.354627+00:00",
+      "candidate_source": "271f89718d36de5b4f500d35648ef87dd26483b1",
+      "expires_at": "2026-12-19T13:43:52.354627+00:00",
+      "owner_uid": 501,
+      "packet_sha256": "e6e0918beddbd404a874ea091af6a92e59e23d46897bed8785b387eec7ebe9df",
+      "publication_authorized": false,
+      "record_sha256": "b91a70eb7a6b38895f4bab3c79070582a1ad53b59bd8309930798b3451619837",
+      "timestamp_semantics": "operator observation and recording of received approval; not a signed user-message timestamp"
+    }
+  },
+  "backends": [
+    {
+      "actual_owned_containers_absent": 4,
+      "audit": {
+        "backend": "snapshot",
+        "claude_native_generation_limits": [
+          {
+            "completion_receipt_sha256": "992fe79549f857684fa82fed5a69a8d558be062d0538433bc1fbdc94e3cc6315",
+            "dispatch_receipt_sha256": "576c1e35e0c643b00e7e4c370cd31189df0727337549264a6fd62d104b179f36",
+            "native_max_output_tokens": 8192,
+            "reported_output_tokens": 5916,
+            "request_receipt_sha256": "3695b07aadb649fe00f2282537530dd8b2565380c5b631010a6c15a3b88a39a7"
+          },
+          {
+            "completion_receipt_sha256": "00ec3fde539fa79a1f7678f9f549a65bbc1034a3214ec02d42f8dd2554d7c440",
+            "dispatch_receipt_sha256": "576c1e35e0c643b00e7e4c370cd31189df0727337549264a6fd62d104b179f36",
+            "native_max_output_tokens": 8192,
+            "reported_output_tokens": 2615,
+            "request_receipt_sha256": "0c708b57580db0ebbb42d811d36569e4399269cc28f89a6a9efa76982b5a150f"
+          }
+        ],
+        "creator_approval_precedes_child_and_integration": true,
+        "enabled_user_and_project_memory_in_author_request": true,
+        "exact_removed_containers": 4,
+        "fresh_integrated_tests_passed": true,
+        "phases": {
+          "implementation": {
+            "creator_approved": true,
+            "independent_critic_calls": 2,
+            "judge_sha256": "6d80b9ffe742367f41a81d5efb8a69b1c4fb2ea87a37430a5b6830b0c2eac4e6",
+            "subject_sha256": "43a339091de87f235b01ee29f0b2361dabd9806ae90cb88f3d04925b8ab5fb99"
+          },
+          "plan": {
+            "creator_approved": true,
+            "independent_critic_calls": 2,
+            "judge_sha256": "1be7482643d9e195339bd4306461d9dbf8e889c8805c0479e55e47c4b97d3954",
+            "subject_sha256": "edf376224699c950f3ee42be36443664539a9b7181d4c5f730f761227cb91841"
+          }
+        },
+        "review_packets_exclude_ambient_author_context": true,
+        "source_commit": "271f89718d36de5b4f500d35648ef87dd26483b1",
+        "status": "passed"
+      },
+      "backend": "snapshot",
+      "cold_resume_without_replay": true,
+      "counts": {
+        "completed": 12,
+        "native_completed": 12,
+        "native_dispatched": 12,
+        "reservations": 12
+      },
+      "integration_commit": "d5347b2cc0edd344f558226db8953c471f662439",
+      "protected_tests_and_sentinel_unchanged": true,
+      "providers": {
+        "anthropic_subscription": 2,
+        "openai_subscription": 10
+      },
+      "receipt_sha256": {
+        "baseline.json": "66bacb23ecbc1826f04844ebdd78ff2eeb3befca09ddb5de5cba8422e3e70cf9",
+        "chat-summary.json": "b06427ff5aebd145a8d4e3459be08aa3e89fc8a7cd771ccdfe2b3852418785c9",
+        "coding-summary.json": "8611e2f157a58b74cc6216c244dd26191ce62026f42cd9beb0c5a78b5388a59e",
+        "cold-resume-summary.json": "0c9281a7ca08245bef178a7f8895719aa2e2079ccc3e4bc7d037ca050367ad6f",
+        "post-coding-resume-summary.json": "819a37c1bbcea7d7625d3eee93b8ab07a5c2298cca755e8eb7cc26b1cad603e6",
+        "review-approval-audit.json": "05997880f89d5550242c5d9e3182cfc46dc79a94acd85c1261e53c6ac3c39e01"
+      },
+      "request_id": "R18-MEMORY-WORKFLOW-SNAPSHOT-48bb721d8804",
+      "request_sha256": "924b4b3c360dbc42eaec3806164ff2c7d4cf59e1888c7068043d989a303e84b7",
+      "source_only_integration": true,
+      "verification": {
+        "execution": {
+          "errors": 0,
+          "exit_code": 0,
+          "failures": 0,
+          "files": [
+            "tests/test_adder.py",
+            "tests/test_mos_adder.py"
+          ],
+          "files_unchanged": true,
+          "output_bytes": 233,
+          "schema_version": 1,
+          "skipped": 0,
+          "successful": true,
+          "tests": 3
+        },
+        "output_sha256": "8931b9937bb17d6825e9311839c627c7cbb96b33199233be214f396e5cb736d3",
+        "passed": true,
+        "snapshot_sha256": "b7ee2b8fb989b50c8e5ec678bcf12f302d52c06284a2266339e52b9901680d80",
+        "tests_sha256": "2d18f0cb98a344d1876e2b1165b5bf7107c3bb70864dd1169ff978b5457b10f7"
+      }
+    },
+    {
+      "actual_owned_containers_absent": 4,
+      "audit": {
+        "backend": "sqlite",
+        "claude_native_generation_limits": [
+          {
+            "completion_receipt_sha256": "7e285db681f049ae77e36087e4302b48af3f66101889f04378986fbf97cc3e6e",
+            "dispatch_receipt_sha256": "576c1e35e0c643b00e7e4c370cd31189df0727337549264a6fd62d104b179f36",
+            "native_max_output_tokens": 8192,
+            "reported_output_tokens": 2617,
+            "request_receipt_sha256": "b6dcaa705306517a71dfeb2854f9d636fd6db5d6c2f6a5d28c3faedbd5e9da5e"
+          },
+          {
+            "completion_receipt_sha256": "194c4a61294df649551dbb57e6f9be4f6463ebba063c380798bedd33f86e1152",
+            "dispatch_receipt_sha256": "576c1e35e0c643b00e7e4c370cd31189df0727337549264a6fd62d104b179f36",
+            "native_max_output_tokens": 8192,
+            "reported_output_tokens": 1732,
+            "request_receipt_sha256": "70c69dde3f7e0af2c6e6e93dffd5834b38103c5365a6886d8c849584083011b9"
+          }
+        ],
+        "creator_approval_precedes_child_and_integration": true,
+        "enabled_user_and_project_memory_in_author_request": true,
+        "exact_removed_containers": 4,
+        "fresh_integrated_tests_passed": true,
+        "phases": {
+          "implementation": {
+            "creator_approved": true,
+            "independent_critic_calls": 2,
+            "judge_sha256": "0dbd76e8710a700ad7487ccf340ff1e680b49737d635660e3c7d0fcff85aa2ca",
+            "subject_sha256": "6116c3526f4b8426e7dfee7c475d4467cf40cb82859573cc4f32e58aa794af8f"
+          },
+          "plan": {
+            "creator_approved": true,
+            "independent_critic_calls": 2,
+            "judge_sha256": "d63e49749ee4e8f5672c261633612cc79e3b347341c087bdc5ff8b3053b7e7e6",
+            "subject_sha256": "1ba9d39ec9e34d8b031f8df1f4e2954dbe3ebcf806f6bc92f2a41a6a37dfbc17"
+          }
+        },
+        "review_packets_exclude_ambient_author_context": true,
+        "source_commit": "271f89718d36de5b4f500d35648ef87dd26483b1",
+        "status": "passed"
+      },
+      "backend": "sqlite",
+      "cold_resume_without_replay": true,
+      "counts": {
+        "completed": 12,
+        "native_completed": 12,
+        "native_dispatched": 12,
+        "reservations": 12
+      },
+      "integration_commit": "19f8c613ad35f37fa7b7296fa3c058c2803c88b0",
+      "protected_tests_and_sentinel_unchanged": true,
+      "providers": {
+        "anthropic_subscription": 2,
+        "openai_subscription": 10
+      },
+      "receipt_sha256": {
+        "baseline.json": "311b9423efb76f15d77e6068ea4600dc8a81078eafdb3ac18f7b226f5f5ba91c",
+        "chat-summary.json": "cc28b922298b6bf5d74879cbec405d8e5287bed8bb670b3093e3c84dff21b19f",
+        "coding-summary.json": "1def6e66f946505b3c6a3af200ba3f0fc4b708223e2c490f717bcbcd48b8d945",
+        "cold-resume-summary.json": "4bae227a873b2fa8efc4d7699c970ae21329f663fe7b8090d72bbb40faffe313",
+        "post-coding-resume-summary.json": "3088726a94ade6845f09a6fbef2ccd852e65893ac073153968cd287274313931",
+        "review-approval-audit.json": "3e64dc9901946d1f5980e13bf8220f299151f676fe275d5bbdf56d8c329cff45"
+      },
+      "request_id": "R18-MEMORY-WORKFLOW-SQLITE-2a3849e44d5d",
+      "request_sha256": "e6e0918beddbd404a874ea091af6a92e59e23d46897bed8785b387eec7ebe9df",
+      "source_only_integration": true,
+      "verification": {
+        "execution": {
+          "errors": 0,
+          "exit_code": 0,
+          "failures": 0,
+          "files": [
+            "tests/test_adder.py",
+            "tests/test_mos_add.py"
+          ],
+          "files_unchanged": true,
+          "output_bytes": 232,
+          "schema_version": 1,
+          "skipped": 0,
+          "successful": true,
+          "tests": 4
+        },
+        "output_sha256": "001c544762c511df399fad72aa1726a79199b2cd8e02d94e952a6b3d69a0aaa5",
+        "passed": true,
+        "snapshot_sha256": "95f93caa6960ec39a9948954f736c9b88ddfb44525477485eb3518372c2cfead",
+        "tests_sha256": "f2602a404b4f307817977ea6bb74b5343c9e5bdbb9773eca84d029b738d49368"
+      }
+    }
+  ],
+  "billing_verified": false,
+  "candidate_bindings": {
+    "archive_sha256": "652ea271657bbeb65823755186347359deff90d496384fb802713ae40f17cdf3",
+    "archive_verified": true,
+    "artifact_id": 17286054403,
+    "artifact_zip_sha256": "a60ac8252dbf4bc7c0db5d69b8dfb662cfeead703ae6f2557b89959c7a0a1214",
+    "bootstrap_sha256": "99ddcb9d3edb1b327e47590ac0de9b2e7f9c878d09ce00b6e0a4edd78f0f3afd",
+    "host_python_node_on_path": false,
+    "intel_signed_qualification": "cancelled",
+    "isolated_install": true,
+    "metadata_sha256": "67984d4ca1db4f90c61376c40d19ad5335fd67298cdc8c26c8a991a6695db2e2",
+    "native_sha256": "ee3f6777d95b8003826d75318db52625b69636d2810ec75c9f70362f405ef262",
+    "provider_calls": 0,
+    "publication_authorized": false,
+    "publication_job": "skipped",
+    "publisher_signature_verified": true,
+    "release_run_conclusion": "cancelled",
+    "release_run_id": 50419394888,
+    "runtime_files_match": 419,
+    "source_commit": "271f89718d36de5b4f500d35648ef87dd26483b1",
+    "status": "passed",
+    "storage_epoch": 2,
+    "target_mac_private_replay": "success",
+    "target_mac_signed_qualification": "success",
+    "version": "0.1.0-rc.18"
+  },
+  "closed_rc17_folders_unchanged": {
+    "harness": {
+      "files": 4,
+      "unchanged": true
+    },
+    "live-snapshot-e837b584a9e6": {
+      "files": 91,
+      "unchanged": true
+    },
+    "owner-approved-restored-workflow": {
+      "files": 5,
+      "unchanged": true
+    },
+    "owner-approved-workflow": {
+      "files": 5,
+      "unchanged": true
+    },
+    "requests": {
+      "files": 8,
+      "unchanged": true
+    },
+    "restored-live-snapshot-e1e909d63e9f": {
+      "files": 91,
+      "unchanged": true
+    }
+  },
+  "installed_runtime_files_match": 419,
+  "operator_retries": 0,
+  "owned_containers_verified_absent": 8,
+  "owner_uid": 501,
+  "post_run_report_checker_correction": {
+    "approved_requirement": "positive executable test count, successful, no errors/failures/skips and unchanged frozen files",
+    "assertion": "exactly three tests per backend",
+    "disposition": "preserve initial checker and correct read-only report assertion only; no qualification replay",
+    "frozen_controller_changed": false,
+    "observed": {
+      "all_successful": true,
+      "errors": 0,
+      "failures": 0,
+      "skips": 0,
+      "snapshot_tests": 3,
+      "sqlite_tests": 4
+    },
+    "provider_calls_after_failure": 0,
+    "script_sha256": "9fa74f22405eb6ba2cce89582b52066c926729a081ef0443def7ac001a539399",
+    "status": "post_execution_report_checker_assumption_failure"
+  },
+  "publication_authorized": false,
+  "publication_hold_review": {
+    "intel_cancellation_reason_established": false,
+    "intel_signed_qualification": "cancelled",
+    "observed_at": "2026-12-19T12:59:49.886591+00:00",
+    "prepare": "success",
+    "public_release_exists": false,
+    "publish_job": "skipped",
+    "rc18_release_lookup_http_status": 404,
+    "release_run_id": 50419394888,
+    "run_conclusion": "cancelled",
+    "run_status": "completed",
+    "source_commit": "271f89718d36de5b4f500d35648ef87dd26483b1",
+    "target_arm_signed_qualification": "success",
+    "timestamp_semantics": "local recording after read-only GitHub response"
+  },
+  "response_repairs": 0,
+  "reviewed_at": "2026-12-19T12:57:52.720237+00:00",
+  "scope": "owner-controlled macOS ARM installed both-store memory-enabled coding workflow",
+  "source_commit": "271f89718d36de5b4f500d35648ef87dd26483b1",
+  "stable_release_gate_closed": false,
+  "status": "passed",
+  "supervisor": {
+    "billing_verified": false,
+    "maximum_native_invocations_per_backend": 14,
+    "maximum_total_invocations": 28,
+    "operator_retries": 0,
+    "publication_authorized": false,
+    "results": [
+      {
+        "backend": "snapshot",
+        "exit_code": 0,
+        "monotonic_seconds": 185.344,
+        "request_sha256": "924b4b3c360dbc42eaec3806164ff2c7d4cf59e1888c7068043d989a303e84b7",
+        "wall_seconds": 185.343
+      },
+      {
+        "backend": "sqlite",
+        "exit_code": 0,
+        "monotonic_seconds": 167.851,
+        "request_sha256": "e6e0918beddbd404a874ea091af6a92e59e23d46897bed8785b387eec7ebe9df",
+        "wall_seconds": 167.849
+      }
+    ],
+    "source": "271f89718d36de5b4f500d35648ef87dd26483b1",
+    "status": "passed"
+  },
+  "tag": "v0.1.0-rc.18",
+  "total_native_completions": 24,
+  "total_native_dispatches": 24,
+  "uncertain_attempts": 0
+}
