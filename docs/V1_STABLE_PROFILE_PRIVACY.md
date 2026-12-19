@@ -280,3 +280,39 @@ Missing remote native OS/auth/containment, memory-off outbound/default/descendan
 egress, API/direct review and other privacy/operations cases remain open. Intel
 signed candidate qualification is cancelled; complete cross-platform qualification
 is not claimed. R16-02 remains open and rc.18 publication remains held.
+
+## Scoped rc.18 memory-off preparation
+
+The owner chooses direct-PID memory-off requests while retaining the broader
+capture gap, and defers Intel, Ubuntu and actual Windows-hosted WSL2 qualification.
+Those host gates remain open. [Fresh requests](RC18_MEMORY_OFF_EGRESS_REQUESTS.md)
+are prepared for signed source `271f897`, both stores, snapshot first then SQLite
+only on snapshot success: one tool-free turn/provider, two invocations/backend.
+At preparation they are not approved or executed. Native version/login-status
+readiness passes without login changes or model inference. Twenty-one focused guard/stop tests,
+eight installed fake-client content cases with 32 negative controls, and four
+owner-Terminal fake-client observer/coordinator turns pass. See the
+[preparation evidence](qualification/rc18/memory-off-preparation.json).
+
+Root direct-PID/effective-PID pktap probes pass quiet/positive controls and cleanup;
+the separate descendant DTrace probe is refused under System Integrity Protection.
+No security setting changes. Direct packet metadata does not prove arbitrary
+descendant/default-updater coverage, encrypted payload exclusion or destination
+identity. The owner retains those gaps explicitly. API credential-reference and
+expired spend-policy proposals exist without a provisioned key or active budget;
+API inspection/direct review require separate exact approvals. R16-02 remains
+open; publication remains held.
+
+The owner subsequently approves both exact requests, including transfer,
+subscription use, unverified native billing/internal retries and the bounded
+administrator direct-PID observer with the retained gaps. Within the shared
+2026-12-19 18:34–19:34 UTC window, snapshot completes first and SQLite follows:
+two native invocations each, four completed total, zero uncertainty/operator
+retry/repair/fallback. Actual stdin excludes the named synthetic selected and
+unrelated canaries; state, receipts, output ceilings and cold resume pass.
+All four captures have zero drops; all eight native/observer PIDs are independently
+absent. All 419 installed source files and pinned client/harness hashes remain
+unchanged. Both requests close without reuse. The extra read-only report-checker
+correction is disclosed in the [execution review](RC18_MEMORY_OFF_EGRESS_REVIEW.md)
+and [evidence](qualification/rc18/memory-off-result.json). This is a scoped local
+pass only; the wider gaps above, R16-02 and publication remain open/held.
