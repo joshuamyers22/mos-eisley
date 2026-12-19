@@ -172,7 +172,20 @@
       "final_request_sha256": null,
       "maximum_dispatches_per_separate_backend": 14,
       "request_family": "R17-MEMORY-WORKFLOW",
-      "status": "blocked_pending_actual_host_image_controller_memory_profile_and_approval"
+      "status": "local_both_store_scope_completed_on_separately_signed_rc18",
+      "rc17_final_request_issued_by_this_catalog": false,
+      "completed_scope": {
+        "candidate_version": "0.1.0-rc.18",
+        "source_commit": "271f89718d36de5b4f500d35648ef87dd26483b1",
+        "host": "owner_controlled_macos_15_1_arm64_uid501_with_docker",
+        "result": "../rc18/memory-workflow-result.json",
+        "snapshot_request_sha256": "924b4b3c360dbc42eaec3806164ff2c7d4cf59e1888c7068043d989a303e84b7",
+        "sqlite_request_sha256": "e6e0918beddbd404a874ea091af6a92e59e23d46897bed8785b387eec7ebe9df",
+        "completed_native_invocations_per_backend": 12,
+        "requests_closed": true,
+        "broader_r16_02_gate_closed": false,
+        "publication_authorized": false
+      }
     },
     {
       "primary_client_logout_authorized": false,

@@ -255,3 +255,28 @@ egress, remote OS/native-auth/containment, API/direct review and other privacy
 composition remain open. The owner Mac's console route is reachable but guest
 identity/access is not yet verified; Linux/WSL2 targets remain unavailable.
 R16-02 and publication remain separate.
+
+## Installed both-store memory workflow, signed rc.18
+
+On 2026-12-19 the owner-controlled macOS 15.1 ARM64/UID 501 host with Docker
+completes `R17-MEMORY-WORKFLOW` on signed rc.18 source `271f897`. After protected
+owner signing approval and installed artifact/native readiness checks, the owner
+separately approves both exact artifact/environment/controller-bound requests and
+synthetic transfer, subscription use and unverified native billing/internal
+retries. Snapshot passes first; SQLite starts only afterward. Each completes
+12 native invocations, 24 total within the 28 ceiling and shared one-hour window.
+
+Enabled user/project memory, plan/tests, provider-diverse independent reviews,
+exact creator approvals before implementation/integration, fresh frozen tests
+(snapshot 3, SQLite 4) and cold resume without replay all pass. No uncertain
+attempt, operator retry, response repair or API fallback occurs. All eight owned
+workers are independently absent; all 419 installed source hashes and six closed
+rc.17 evidence folders remain unchanged. The extra post-run report checker's
+incorrect equal-test-count assertion and its provider-free correction remain
+disclosed in the [execution review](RC18_MEMORY_WORKFLOW_REVIEW.md).
+
+This closes only the named local full enabled-memory workflow composition.
+Missing remote native OS/auth/containment, memory-off outbound/default/descendant
+egress, API/direct review and other privacy/operations cases remain open. Intel
+signed candidate qualification is cancelled; complete cross-platform qualification
+is not claimed. R16-02 remains open and rc.18 publication remains held.

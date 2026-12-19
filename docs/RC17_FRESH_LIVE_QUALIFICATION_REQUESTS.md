@@ -105,7 +105,7 @@ Docker digest, auth identity, price or grant fills a missing field.
 | `R17-HOST-LINUX-X64` | Ubuntu 22.04 x86_64 | Same missing host/permission/process/Docker boundaries | Separate snapshot/SQLite requests, at most 14 each |
 | `R17-HOST-LINUX-ARM64` | Ubuntu 22.04 arm64 | Same missing host/permission/process/Docker boundaries | Separate snapshot/SQLite requests, at most 14 each |
 | `R17-HOST-WSL2` | Actual Windows-hosted WSL2, Linux x86_64 | Windows build, WSL version/distro/kernel, private Linux filesystem, native auth, Git and applicable Linux containment | Separate snapshot/SQLite requests, at most 14 each |
-| `R17-MEMORY-WORKFLOW` | First admitted owner host with Docker | Enabled curated-memory composition through installed coding/review/creator approval/integration/fresh tests | Separate both-store requests, at most 14 each; combine with a missing-host workflow when its controller supports the exact memory profile |
+| `R17-MEMORY-WORKFLOW` — local scope complete on signed rc.18 | Owner-controlled macOS 15.1 ARM64, UID 501, Docker | [Installed both-store memory-enabled coding/review/creator approval/integration/fresh tests passed](RC18_MEMORY_WORKFLOW_REVIEW.md); remote profiles remain separate | Fresh exact rc.18 requests independently approved: snapshot first, then SQLite, 12 completed invocations each within the 14/backend ceiling; requests closed, old rc.17 campaigns unchanged |
 
 The 14-dispatch ceiling follows the canonical bounded subscription workflow,
 including any explicitly planned uncertain cancellation. It is not a promise of
