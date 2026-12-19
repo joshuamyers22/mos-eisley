@@ -185,3 +185,18 @@ No blocking finding remains in this operator review; it is not independent
 human approval. Host `make check` is started; final outcome and exact-head CI are
 recorded in the PR before normal merge. Owner review of the concrete revision is
 still required. No self-authored GitHub approval or protection bypass is used.
+
+The host gate passes: 3975 source tests run (17 skipped), 2939 installed-wheel
+tests run (13 skipped), 86% coverage, lint/format/typing/export/build/smoke, exit 0.
+The initial evidence commit `e6066eb` triggers three generic API-key findings on
+SHA-256 metadata fields. Each value is checked against the retained reference
+document or controller file and matches exactly. No credential value is present
+in those fields. Following the existing `.gitleaksignore` convention, add only
+the three exact introducing-commit/file/rule/line fingerprints. Retain the failed
+scan and private metadata-only review. The final PR scope is thirteen documents/
+metadata files, including these narrow historical exceptions; no broad rule or
+product code changes. Required secret scanning and all exact-head CI must pass
+on the corrected revision before owner-reviewed normal merge. The full host gate
+above covers the unchanged product/evidence batch; later changes are only this
+exception list and work-note disclosure, checked by whitespace/link/binding
+validation and exact-head CI.
