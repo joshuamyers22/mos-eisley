@@ -316,3 +316,28 @@ unchanged. Both requests close without reuse. The extra read-only report-checker
 correction is disclosed in the [execution review](RC18_MEMORY_OFF_EGRESS_REVIEW.md)
 and [evidence](qualification/rc18/memory-off-result.json). This is a scoped local
 pass only; the wider gaps above, R16-02 and publication remain open/held.
+
+## Separately approved local API inspection, signed rc.18
+
+On 2026-12-19 the owner separately approves exact metadata-only readiness, then
+fresh exact API data/spend authority bound to that successful receipt, unchanged
+signed rc.18 source `271f897`, macOS ARM/UID 501, SDK 3.40.0, synthetic fixture and
+policy/ledger/controllers. One metadata lookup returns `gpt-5.6-luna` visible and
+closes without generation authority. Only after the second owner decision does
+the installed explicit `/inspect` profile use that API model at medium effort.
+
+The fresh SQLite memory-off session completes two model responses/counts and four
+read-only tool calls. Two entries settle at 624 micro-USD on the local ledger,
+within the $1 aggregate/$0.10 response caps, with zero uncertainty/retry/repair/
+fallback. The correct synthetic-source answer and references are reviewed. Cold
+resume adds no usage or receipt/state changes. Both CLI PIDs are independently
+absent; 419 source files and the bound harness/fixture remain unchanged. Both
+requests close; no key is retained and unused local balance/slots are not reusable.
+See [review](RC18_API_INSPECTION_REVIEW.md) and
+[result](qualification/rc18/api-inspection-result.json).
+
+This completes the named local API-inspection profile only. Full per-tool live
+trace, actual invoice/token-count fees, account identity, arbitrary descendants/
+default updater, encrypted content and destination identity remain unproven.
+Direct review, deferred host profiles and remaining real-principal composition
+stay open. R16-02 remains open and publication held.
