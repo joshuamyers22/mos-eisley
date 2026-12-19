@@ -1,0 +1,227 @@
+{
+  "api_inference_authorized": false,
+  "billing_and_native_internal_retries_verified": false,
+  "candidate": {
+    "archive_sha256": "652ea271657bbeb65823755186347359deff90d496384fb802713ae40f17cdf3",
+    "archive_verified": true,
+    "bootstrap_sha256": "99ddcb9d3edb1b327e47590ac0de9b2e7f9c878d09ce00b6e0a4edd78f0f3afd",
+    "isolated_install": true,
+    "metadata_sha256": "67984d4ca1db4f90c61376c40d19ad5335fd67298cdc8c26c8a991a6695db2e2",
+    "native_sha256": "ee3f6777d95b8003826d75318db52625b69636d2810ec75c9f70362f405ef262",
+    "provider_calls": 0,
+    "publication_authorized": false,
+    "publisher_signature_verified": true,
+    "real_native_client_grants": 0,
+    "runtime_files_match": 419,
+    "source_commit": "271f89718d36de5b4f500d35648ef87dd26483b1",
+    "status": "passed",
+    "storage_epoch": 2,
+    "version": "0.1.0-rc.18"
+  },
+  "capture": {
+    "claims_arbitrary_descendant_coverage": false,
+    "claims_default_updater_coverage": false,
+    "claims_encrypted_payload_exclusion": false,
+    "destination_identity_verified": false,
+    "interface": "pktap,all",
+    "maximum_kernel_drops": 0,
+    "packet_payload_retained": false,
+    "positive_minimum_packets": 1,
+    "process_scope": "direct_pid_or_effective_pid",
+    "raw_pcap": false
+  },
+  "environment_sha256": "5b5c2aa618b9b5b2cdfa95b7fdde19700b3e15e53ca5e55b991f79352463277c",
+  "global_stop_on_first_unplanned_failure": true,
+  "harness_sha256": {
+    "egress_contract.py": "5c8773d9b770cd2977cc06454b60e408da2caa48c619277b328f716bcbe4756e",
+    "off_common.py": "dd5ae238ecb43056055ee733fee10ec000b21bd48c42d1e0223c634893b7ddfb",
+    "off_controller.py": "7c6f6ac614c2b0c1ba5e173f1cafecb0e471f3e0f386a2aad3eb02f4703a33c5",
+    "off_observer.py": "ded655b89b3cbab6eaa5868688b1df72c3249836b0da4de634d6014a89c34eeb",
+    "off_wrapper.py": "42f0e160d150833ab694b84b0070db78176cf0b43d4f6efdbf346619daca63ff",
+    "run_owner_off.py": "7c7ea47d4fa985cc85ab5eec0189ea3860fcd849703423e05134065e24a75ad2"
+  },
+  "host": {
+    "architecture": "arm64",
+    "os": "macOS",
+    "version": "15.1"
+  },
+  "launch_guard_sha256": "c50418c7119c7a7e9454cd3c4e926cfd53d2265591097d6e5fb317c621fd4637",
+  "limits_per_backend": {
+    "api_fallback": false,
+    "backend_wall_seconds": 900,
+    "case_wall_seconds": 210,
+    "combined_wall_seconds": 1800,
+    "input_bytes": 128000,
+    "maximum_owner_approval_seconds": 3600,
+    "native_invocations": 2,
+    "native_timeout_seconds": 120,
+    "observer_metadata_bytes": 2000000,
+    "observer_seconds": 150,
+    "operator_retries": 0,
+    "output_text_bytes": 16000,
+    "output_tokens": 8192,
+    "per_provider_invocations": 1,
+    "response_repairs": 0
+  },
+  "ordering": [
+    "snapshot",
+    "sqlite_only_if_snapshot_passes"
+  ],
+  "owner_terminal_command_sha256": "f6489af93da9cdae23f363fc6c5aa970da704b6b4b94cce8ce4aec2f94ca45f8",
+  "owner_uid": 501,
+  "preparation_checks": {
+    "fixture_capture_reviews": [
+      {
+        "arbitrary_descendant_coverage": false,
+        "captured_packets": 12,
+        "default_updater_coverage": false,
+        "encrypted_payload_exclusion_proven": false,
+        "kernel_dropped_packets": 0,
+        "metadata_bytes": 1331,
+        "observer_removed": true,
+        "raw_packet_payload_retained": false,
+        "raw_pcap_written": false,
+        "review_sha256": "185150df3becceb420106d4a2453b0bfe51fa2bc8519da477e5ccff5717429d9",
+        "scope": "direct_PID_or_effective_PID_IP_metadata",
+        "status": "passed"
+      },
+      {
+        "arbitrary_descendant_coverage": false,
+        "captured_packets": 12,
+        "default_updater_coverage": false,
+        "encrypted_payload_exclusion_proven": false,
+        "kernel_dropped_packets": 0,
+        "metadata_bytes": 1331,
+        "observer_removed": true,
+        "raw_packet_payload_retained": false,
+        "raw_pcap_written": false,
+        "review_sha256": "6ebe66262f86a1b52382a4cde06e728c3b92057c1c356c68296bc463413bc210",
+        "scope": "direct_PID_or_effective_PID_IP_metadata",
+        "status": "passed"
+      },
+      {
+        "arbitrary_descendant_coverage": false,
+        "captured_packets": 12,
+        "default_updater_coverage": false,
+        "encrypted_payload_exclusion_proven": false,
+        "kernel_dropped_packets": 0,
+        "metadata_bytes": 1331,
+        "observer_removed": true,
+        "raw_packet_payload_retained": false,
+        "raw_pcap_written": false,
+        "review_sha256": "91fb0fd6eedc5b1a6ed0c8fd8e6272037154667a8f0cb182a64cf87eb8d6b71e",
+        "scope": "direct_PID_or_effective_PID_IP_metadata",
+        "status": "passed"
+      },
+      {
+        "arbitrary_descendant_coverage": false,
+        "captured_packets": 12,
+        "default_updater_coverage": false,
+        "encrypted_payload_exclusion_proven": false,
+        "kernel_dropped_packets": 0,
+        "metadata_bytes": 1331,
+        "observer_removed": true,
+        "raw_packet_payload_retained": false,
+        "raw_pcap_written": false,
+        "review_sha256": "6776a15cee3adb575f2227ffbe53bf498dcfd289a3274bf748186bb79eb7c6b7",
+        "scope": "direct_PID_or_effective_PID_IP_metadata",
+        "status": "passed"
+      }
+    ],
+    "installed_fake_client_on_off_cases_passed": 8,
+    "installed_owner_terminal_coordination_fake_cases_passed": 4,
+    "live_owner_approvals_created": 0,
+    "live_request_scopes_created": 0,
+    "native_inference_calls": 0,
+    "native_metadata_status_checks_passed": 4,
+    "negative_controls_passed": 32,
+    "official_client_grants_created": 0,
+    "payload_tests_passed": 7,
+    "request_guard_tests_passed": 11,
+    "supervisor_order_stop_tests_passed": 3
+  },
+  "prepared_at": "2026-12-19T18:05:54.856872+00:00",
+  "publication_authorized": false,
+  "request_family": "R17-MEMORY-OFF-EGRESS",
+  "requests": [
+    {
+      "backend": "snapshot",
+      "cases": [
+        {
+          "case_id": "openai_subscription-41d469c558ab",
+          "effort": "medium",
+          "model": "gpt-6-sol",
+          "official_client_sha256": "8813367285524ac798dd96d1b071aea30d58708c7226fd236cd275cf1cfdee31",
+          "provider": "openai_subscription",
+          "wrapper_config_sha256": "3364f0d7dc3490c8b8d1a514f4dff10d5ef5cfe2642f8b1576f03a511b7e6c73",
+          "wrapper_sha256": "cd7b541ce8b1a4e80e784128e61a42386c4cdfe9e0ffc8fdf4919f57774f212b"
+        },
+        {
+          "case_id": "anthropic_subscription-4d67fe29baaa",
+          "effort": "high",
+          "model": "claude-sonnet-5",
+          "official_client_sha256": "d8cb1e5c79684cc12a8bfc813e3a2073406921b6245744b3009be3ab5651d21e",
+          "provider": "anthropic_subscription",
+          "wrapper_config_sha256": "8135e00ecd908e3c809d2d50364731bce676c84799fe211e0e7f5d18aa3deb77",
+          "wrapper_sha256": "62f2b59e863d748c2df6c8c995e3a84907beb87d4d6163260f0a5fbd5724db19"
+        }
+      ],
+      "native_invocations_maximum": 2,
+      "private_request_path": "/Users/josh/Projects/mos-eisley-rc18-privacy-egress/.work/off_requests/snapshot.json",
+      "request_id": "R18-MEMORY-OFF-SNAPSHOT-741e673ce8a1",
+      "sha256": "e03615fba666f490fa25550180ed40df708bee660a03a6e4a8b7d119aa66fd45"
+    },
+    {
+      "backend": "sqlite",
+      "cases": [
+        {
+          "case_id": "openai_subscription-3bbf29ae2268",
+          "effort": "medium",
+          "model": "gpt-6-sol",
+          "official_client_sha256": "8813367285524ac798dd96d1b071aea30d58708c7226fd236cd275cf1cfdee31",
+          "provider": "openai_subscription",
+          "wrapper_config_sha256": "76f7594f55d85202f5975cc282c3be4b20c48331259f4aa67239b148e9e303f1",
+          "wrapper_sha256": "ab39f6892f381551c6c47d3245bbe21eaa0b502a01bd943d80d56829669ce584"
+        },
+        {
+          "case_id": "anthropic_subscription-7b4552b0c350",
+          "effort": "high",
+          "model": "claude-sonnet-5",
+          "official_client_sha256": "d8cb1e5c79684cc12a8bfc813e3a2073406921b6245744b3009be3ab5651d21e",
+          "provider": "anthropic_subscription",
+          "wrapper_config_sha256": "a846e3f5b2d47e9ac944ad72c646d7e11319d9ae70a6880204c13e582d2dcf62",
+          "wrapper_sha256": "463a2a9d7e98c9179d93863adc2224ba66b1bf802def4a1298d0e3958b8c8709"
+        }
+      ],
+      "native_invocations_maximum": 2,
+      "private_request_path": "/Users/josh/Projects/mos-eisley-rc18-privacy-egress/.work/off_requests/sqlite.json",
+      "request_id": "R18-MEMORY-OFF-SQLITE-2d93d21bfcdb",
+      "sha256": "4885b35195293defef92b318932d669f012e5e8e441e5594582f57b2b896b619"
+    }
+  ],
+  "retained_evidence_sha256": {
+    "api-setup/supported-cli-setup-review.json": "0213a338a46e2f3c168274050a6210572fe27e03da5e1cb0013d6dddd837670d",
+    "egress-candidate.json": "3674dc3a31d52c1f3bd61ef0724ec5d35ab8a27f7f8681eb80661ba23b520abe",
+    "fixture_off_approvals/execution/summary.json": "1f4c35189a912d164a86aab6122a4b3319a0537b46c65e34c75f612431b18685",
+    "installed-egress-rehearsal.json": "2f271ec2993e53ea4d5cae92086de4001f58d226c1a35e02c86b82d27e2e3ebc",
+    "network-fixture-controls.json": "1afc9b7483a35c88ce2a9d09c745a6acce2ef97be72cf508c3d28461a9fcbd1d",
+    "off-harness-before-rehearsal.json": "897ac410d3a9fd212f3e93ea1d2502488fa494fd8be29588241529aece4935d1",
+    "off-native-readiness.json": "419272317068bb29191f32a4cc7011bd3259cc927e49c0f23f487a8076c4a9d0",
+    "off-owner-rehearsal-review.json": "a4d829e9faf3bff72f755515f1ba1980e5b77695f7ea51df1bf5c14e5fa1dd38",
+    "owner-descendant-probe/result.json": "e25c042d323c191b9a4ce4ab9aaa3ba1d40bfc50c0fd177077489a74e6b6bf10",
+    "owner-observer-probe/result.json": "fe0133f04036074d51152e536c41f644912a05fc1e7fded0ca2624d708f633fa"
+  },
+  "retained_open_gates": [
+    "arbitrary_descendant_and_default_updater_egress",
+    "encrypted_wire_payload_exclusion_and_destination_identity",
+    "api_inspection_and_direct_review",
+    "other_real_principal_privacy_lifecycle_composition",
+    "deferred_Intel_Ubuntu_and_Windows_hosted_WSL2"
+  ],
+  "schema_version": 1,
+  "source_commit": "271f89718d36de5b4f500d35648ef87dd26483b1",
+  "status": "prepared_awaiting_exact_owner_approval",
+  "storage_epoch": 2,
+  "version": "0.1.0-rc.18",
+  "whole_R16_02_closed": false
+}

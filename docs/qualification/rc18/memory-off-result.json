@@ -1,0 +1,316 @@
+{
+  "api_fallback": false,
+  "approval_records": {
+    "snapshot": {
+      "accept_unverified_native_billing_retries": true,
+      "acknowledge_descendant_and_default_capture_gap": true,
+      "acknowledge_no_encrypted_payload_exclusion_proof": true,
+      "allow_data_transfer": true,
+      "allow_direct_pid_packet_metadata": true,
+      "allow_subscription_usage": true,
+      "approved_at": "2026-12-19T18:34:00.855851+00:00",
+      "authority_kind": "owner_exact_request_approval",
+      "expires_at": "2026-12-19T19:34:00.855851+00:00",
+      "owner_instruction": "approve the two prepared requests",
+      "owner_uid": 501,
+      "packet_sha256": "e03615fba666f490fa25550180ed40df708bee660a03a6e4a8b7d119aa66fd45",
+      "publication_authorized": false,
+      "record_sha256": "c38723b6b28fa197727d56a67554a3ed619ee5f918e30c5b4686f7d5a8f45230",
+      "source": "271f89718d36de5b4f500d35648ef87dd26483b1",
+      "timestamp_semantics": "operator observation and recording of received owner approval; not a signed user-message timestamp"
+    },
+    "sqlite": {
+      "accept_unverified_native_billing_retries": true,
+      "acknowledge_descendant_and_default_capture_gap": true,
+      "acknowledge_no_encrypted_payload_exclusion_proof": true,
+      "allow_data_transfer": true,
+      "allow_direct_pid_packet_metadata": true,
+      "allow_subscription_usage": true,
+      "approved_at": "2026-12-19T18:34:00.855851+00:00",
+      "authority_kind": "owner_exact_request_approval",
+      "expires_at": "2026-12-19T19:34:00.855851+00:00",
+      "owner_instruction": "approve the two prepared requests",
+      "owner_uid": 501,
+      "packet_sha256": "4885b35195293defef92b318932d669f012e5e8e441e5594582f57b2b896b619",
+      "publication_authorized": false,
+      "record_sha256": "2da45be6e4c8159befcf3442f7c55265f5d61f588c23b1a5aca027d7db98a4cf",
+      "source": "271f89718d36de5b4f500d35648ef87dd26483b1",
+      "timestamp_semantics": "operator observation and recording of received owner approval; not a signed user-message timestamp"
+    }
+  },
+  "backends": [
+    {
+      "backend": "snapshot",
+      "cases": [
+        {
+          "application_native_payload": {
+            "fresh_user_turns": 1,
+            "memory_enabled": false,
+            "payload_bytes": 195,
+            "payload_sha256": "d9798d5199463ab787587cbcae51fc33387e915a6d9ab1d479826e8dcbab2d4b",
+            "selected_memory_matches": true,
+            "status": "passed",
+            "unrelated_canaries_absent": true
+          },
+          "billing_verified": false,
+          "case_id": "openai_subscription-41d469c558ab",
+          "case_review_sha256": "9064eb931e53ac1d3f2592a4bb02672d1431e497c3534e6914096fdf677500b4",
+          "cold_resume_without_dispatch": true,
+          "completion_receipt_sha256": "95e8b59477af582ba97d8c2ce1ea79a0be451e3255e8b2dc5abc358a8c78e225",
+          "counts": {
+            "completed": 1,
+            "native_completed": 1,
+            "native_dispatched": 1,
+            "reserved": 1
+          },
+          "direct_pid_capture": {
+            "arbitrary_descendant_coverage": false,
+            "captured_packets": 2042,
+            "default_updater_coverage": false,
+            "encrypted_payload_exclusion_proven": false,
+            "kernel_dropped_packets": 0,
+            "metadata_bytes": 233263,
+            "observer_removed": true,
+            "raw_packet_payload_retained": false,
+            "raw_pcap_written": false,
+            "scope": "direct_PID_or_effective_PID_IP_metadata",
+            "status": "passed"
+          },
+          "fresh_history": true,
+          "independently_absent_native_and_observer_pids": 2,
+          "memory_disabled": true,
+          "official_client_sha256": "8813367285524ac798dd96d1b071aea30d58708c7226fd236cd275cf1cfdee31",
+          "provider": "openai_subscription",
+          "reported_native_usage": {
+            "cache_read": 7168,
+            "cache_write": 0,
+            "input": 9056,
+            "output": 53,
+            "reasoning": 29,
+            "unit": "tokens"
+          },
+          "reported_output_tokens": 53,
+          "request_receipt_sha256": "e1401f5d516058815e5acd8d1ea15046b04c16de8d0ee032b456c551190bd980",
+          "source_reconstructed_payload_and_receipt_match": true,
+          "status": "passed",
+          "whole_native_egress_qualified": false,
+          "wrapper_sha256": "cd7b541ce8b1a4e80e784128e61a42386c4cdfe9e0ffc8fdf4919f57774f212b"
+        },
+        {
+          "application_native_payload": {
+            "fresh_user_turns": 1,
+            "memory_enabled": false,
+            "payload_bytes": 225,
+            "payload_sha256": "0135911d1c6ecb447a40dd073eca51fb5acebe5065e127b2de6e3504e4f8f7e5",
+            "selected_memory_matches": true,
+            "status": "passed",
+            "unrelated_canaries_absent": true
+          },
+          "billing_verified": false,
+          "case_id": "anthropic_subscription-4d67fe29baaa",
+          "case_review_sha256": "518b3b4b98f1c968c2fbda8f257bc25001fa105c1738946b11b3e9ccb56c873d",
+          "cold_resume_without_dispatch": true,
+          "completion_receipt_sha256": "8e5ee3d56c0afe922fcf05c55204fd5ae051c058c56ee60e2cbf9a064c751d54",
+          "counts": {
+            "completed": 1,
+            "native_completed": 1,
+            "native_dispatched": 1,
+            "reserved": 1
+          },
+          "direct_pid_capture": {
+            "arbitrary_descendant_coverage": false,
+            "captured_packets": 376,
+            "default_updater_coverage": false,
+            "encrypted_payload_exclusion_proven": false,
+            "kernel_dropped_packets": 0,
+            "metadata_bytes": 37617,
+            "observer_removed": true,
+            "raw_packet_payload_retained": false,
+            "raw_pcap_written": false,
+            "scope": "direct_PID_or_effective_PID_IP_metadata",
+            "status": "passed"
+          },
+          "fresh_history": true,
+          "independently_absent_native_and_observer_pids": 2,
+          "memory_disabled": true,
+          "official_client_sha256": "d8cb1e5c79684cc12a8bfc813e3a2073406921b6245744b3009be3ab5651d21e",
+          "provider": "anthropic_subscription",
+          "reported_native_usage": {
+            "cache_read": 0,
+            "cache_write": 1043,
+            "input": 1045,
+            "output": 25,
+            "reasoning": 0,
+            "unit": "tokens"
+          },
+          "reported_output_tokens": 25,
+          "request_receipt_sha256": "56cab69f216c40e7e52e39251c84dcea04ede770a82a1f0f3462843be721c40b",
+          "source_reconstructed_payload_and_receipt_match": true,
+          "status": "passed",
+          "whole_native_egress_qualified": false,
+          "wrapper_sha256": "62f2b59e863d748c2df6c8c995e3a84907beb87d4d6163260f0a5fbd5724db19"
+        }
+      ],
+      "native_completions": 2,
+      "native_invocations": 2,
+      "request_sha256": "e03615fba666f490fa25550180ed40df708bee660a03a6e4a8b7d119aa66fd45",
+      "status": "passed",
+      "summary_sha256": "9d70cab54c83cc21ff95577f10d83552da0841c5c42cf4a828d000a07019c555"
+    },
+    {
+      "backend": "sqlite",
+      "cases": [
+        {
+          "application_native_payload": {
+            "fresh_user_turns": 1,
+            "memory_enabled": false,
+            "payload_bytes": 195,
+            "payload_sha256": "4b89c6e17356820d5e301a1d5912073ff7c360ba67df841cc1f5297afc6aaf74",
+            "selected_memory_matches": true,
+            "status": "passed",
+            "unrelated_canaries_absent": true
+          },
+          "billing_verified": false,
+          "case_id": "openai_subscription-3bbf29ae2268",
+          "case_review_sha256": "a2d203da93a88324fb7a1efc5bf0057f6ede4694429cb42cd92665ca1517e0f9",
+          "cold_resume_without_dispatch": true,
+          "completion_receipt_sha256": "c8084988427dfa4cfdbd476befd24680d3379f89d2ebcc6cdb216f4df8283ab6",
+          "counts": {
+            "completed": 1,
+            "native_completed": 1,
+            "native_dispatched": 1,
+            "reserved": 1
+          },
+          "direct_pid_capture": {
+            "arbitrary_descendant_coverage": false,
+            "captured_packets": 2009,
+            "default_updater_coverage": false,
+            "encrypted_payload_exclusion_proven": false,
+            "kernel_dropped_packets": 0,
+            "metadata_bytes": 230079,
+            "observer_removed": true,
+            "raw_packet_payload_retained": false,
+            "raw_pcap_written": false,
+            "scope": "direct_PID_or_effective_PID_IP_metadata",
+            "status": "passed"
+          },
+          "fresh_history": true,
+          "independently_absent_native_and_observer_pids": 2,
+          "memory_disabled": true,
+          "official_client_sha256": "8813367285524ac798dd96d1b071aea30d58708c7226fd236cd275cf1cfdee31",
+          "provider": "openai_subscription",
+          "reported_native_usage": {
+            "cache_read": 7168,
+            "cache_write": 0,
+            "input": 9064,
+            "output": 64,
+            "reasoning": 40,
+            "unit": "tokens"
+          },
+          "reported_output_tokens": 64,
+          "request_receipt_sha256": "a5ddef88cca8413f3ca0975505ee0b8b64a33e1ef2afdf714fa3412daa326b0b",
+          "source_reconstructed_payload_and_receipt_match": true,
+          "status": "passed",
+          "whole_native_egress_qualified": false,
+          "wrapper_sha256": "ab39f6892f381551c6c47d3245bbe21eaa0b502a01bd943d80d56829669ce584"
+        },
+        {
+          "application_native_payload": {
+            "fresh_user_turns": 1,
+            "memory_enabled": false,
+            "payload_bytes": 225,
+            "payload_sha256": "1037c246001682ac55f097a75443d6d0719e080a2be19ed96c7150213c59c616",
+            "selected_memory_matches": true,
+            "status": "passed",
+            "unrelated_canaries_absent": true
+          },
+          "billing_verified": false,
+          "case_id": "anthropic_subscription-7b4552b0c350",
+          "case_review_sha256": "2d4a5ebb1809f0ebc3b855ec6479f9c4d64453c3b965a793da236e4150d2b951",
+          "cold_resume_without_dispatch": true,
+          "completion_receipt_sha256": "ee4cd86f2cf705320b9b373c337dfeb129332a5bce0cca29d4be66c1ee675271",
+          "counts": {
+            "completed": 1,
+            "native_completed": 1,
+            "native_dispatched": 1,
+            "reserved": 1
+          },
+          "direct_pid_capture": {
+            "arbitrary_descendant_coverage": false,
+            "captured_packets": 291,
+            "default_updater_coverage": false,
+            "encrypted_payload_exclusion_proven": false,
+            "kernel_dropped_packets": 0,
+            "metadata_bytes": 28978,
+            "observer_removed": true,
+            "raw_packet_payload_retained": false,
+            "raw_pcap_written": false,
+            "scope": "direct_PID_or_effective_PID_IP_metadata",
+            "status": "passed"
+          },
+          "fresh_history": true,
+          "independently_absent_native_and_observer_pids": 2,
+          "memory_disabled": true,
+          "official_client_sha256": "d8cb1e5c79684cc12a8bfc813e3a2073406921b6245744b3009be3ab5651d21e",
+          "provider": "anthropic_subscription",
+          "reported_native_usage": {
+            "cache_read": 0,
+            "cache_write": 1043,
+            "input": 1045,
+            "output": 25,
+            "reasoning": 0,
+            "unit": "tokens"
+          },
+          "reported_output_tokens": 25,
+          "request_receipt_sha256": "a1017e4c76bd43def000bee2b913caaea959813d22e6ab549694cc84120ebf76",
+          "source_reconstructed_payload_and_receipt_match": true,
+          "status": "passed",
+          "whole_native_egress_qualified": false,
+          "wrapper_sha256": "463a2a9d7e98c9179d93863adc2224ba66b1bf802def4a1298d0e3958b8c8709"
+        }
+      ],
+      "native_completions": 2,
+      "native_invocations": 2,
+      "request_sha256": "4885b35195293defef92b318932d669f012e5e8e441e5594582f57b2b896b619",
+      "status": "passed",
+      "summary_sha256": "0720a871fe508f2b067f8f2c3d40c70dbadbc1398cf2055117524f0d309fb89b"
+    }
+  ],
+  "billing_and_native_internal_retries_verified": false,
+  "broader_descendant_default_egress_gate_closed": false,
+  "campaign_summary_sha256": "a24944c726efed0e05ae358cb95647ba99caa36582b1a63b2106ad528d65700e",
+  "destination_identity_verified": false,
+  "encrypted_payload_exclusion_proven": false,
+  "host": {
+    "architecture": "arm64",
+    "os": "macOS",
+    "version": "15.1"
+  },
+  "installed_runtime_source_files_unchanged": 419,
+  "native_and_observer_pids_independently_absent": 8,
+  "native_completions": 4,
+  "native_invocations": 4,
+  "official_client_and_harness_bindings_unchanged": true,
+  "operator_retries": 0,
+  "owner_uid": 501,
+  "preparation_record_sha256": "cc71404fc53761a4315ef24b00dcc23dbdfd8a366c44923b29587dafd83f0d23",
+  "publication_authorized": false,
+  "read_only_post_audit_correction_sha256": "016aa4f789b6616f9e290266ffc4b838a2499aff35401fdc8b4ac2404986ff53",
+  "requests_closed": true,
+  "response_repairs": 0,
+  "retained_open_gates": [
+    "arbitrary_descendant_and_default_updater_egress",
+    "encrypted_wire_payload_exclusion_and_destination_identity",
+    "api_inspection_and_direct_review",
+    "other_real_principal_privacy_lifecycle_composition",
+    "deferred_Intel_Ubuntu_and_Windows_hosted_WSL2"
+  ],
+  "reviewed_at": "2026-12-19T18:38:12.990980+00:00",
+  "schema_version": 1,
+  "source": "271f89718d36de5b4f500d35648ef87dd26483b1",
+  "status": "passed_scoped_requests_closed",
+  "storage_epoch": 2,
+  "uncertain_attempts": 0,
+  "version": "0.1.0-rc.18",
+  "whole_R16_02_closed": false
+}
