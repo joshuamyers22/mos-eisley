@@ -1,6 +1,8 @@
 """Offline qualification harness cannot admit missing or substituted identities."""
 
+import json
 import os
+import subprocess
 import sys
 import tempfile
 import unittest
@@ -21,6 +23,53 @@ from tools.qualify_native_progress import (
 
 @unittest.skipUnless(os.name == "posix", "native progress qualification")
 class ProgressQualificationTests(unittest.TestCase):
+    def test_missing_receipt_reports_only_stage_flags_and_never_retries(self) -> None:
+        for stage in ("admission", "preflight", "dispatch"):
+            with self.subTest(stage=stage), tempfile.TemporaryDirectory() as temporary:
+                root = Path(temporary).resolve()
+
+                def refused(
+                    *args: object,
+                    root: Path = root,
+                    stage: str = stage,
+                    **kwargs: object,
+                ) -> subprocess.CompletedProcess[str]:
+                    attempt = root / "attempts/silent"
+                    if stage != "admission":
+                        attempt.mkdir(mode=0o700)
+                        (attempt / "request.json").write_text("{}")
+                    if stage == "dispatch":
+                        (attempt / "dispatch.json").write_text("{}")
+                    return subprocess.CompletedProcess([], 2, MARKER, str(root))
+
+                with (
+                    patch(
+                        "tools.qualify_native_progress.subprocess.run",
+                        side_effect=refused,
+                    ) as run,
+                    self.assertRaisesRegex(
+                        ValueError, "has no failure receipt"
+                    ) as caught,
+                ):
+                    probe(root / "unused-executable", root, {})
+                self.assertEqual(run.call_count, 1)
+                message = str(caught.exception)
+                self.assertNotIn(MARKER, message)
+                self.assertNotIn(str(root), message)
+                self.assertLess(len(message), 512)
+                flags = json.loads(message.split(": ", 1)[1])
+                self.assertEqual(
+                    flags,
+                    {
+                        "case": "silent",
+                        "returncode": 2,
+                        "request": stage != "admission",
+                        "dispatch": stage == "dispatch",
+                        "event-progress": False,
+                        "completion": False,
+                    },
+                )
+
     def test_terminal_fixture_is_valid_under_the_real_protocol_parser(self) -> None:
         request = ModelRequest(
             provider="anthropic_subscription",

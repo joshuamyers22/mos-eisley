@@ -212,7 +212,28 @@ def probe(
         )
         if outcome.returncode != 2:
             raise ValueError("offline diagnostic did not refuse the stalled fixture")
-        raw = (attempt / "failure.json").read_bytes()
+        try:
+            raw = (attempt / "failure.json").read_bytes()
+        except FileNotFoundError:
+            # Exit 2 also covers admission/preflight refusal. Keep that distinct
+            # from a dispatched deadline without exposing arbitrary CLI output.
+            stage = {
+                "case": name,
+                "returncode": outcome.returncode,
+                **{
+                    receipt: (attempt / f"{receipt}.json").exists()
+                    for receipt in (
+                        "request",
+                        "dispatch",
+                        "event-progress",
+                        "completion",
+                    )
+                },
+            }
+            raise ValueError(
+                "offline diagnostic has no failure receipt: "
+                + json.dumps(stage, sort_keys=True)
+            ) from None
         if MARKER.encode() in raw or str(client).encode() in raw or len(raw) >= 1024:
             raise ValueError("native failure diagnostics exposed fixture content")
         failure = json.loads(raw)
