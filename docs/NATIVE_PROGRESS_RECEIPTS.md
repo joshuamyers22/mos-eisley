@@ -38,6 +38,14 @@ Completion is not an independent attestation that every descendant is absent.
 Cancellation still propagates normally and retains the existing uncertain-usage
 semantics; it does not acquire a completed provider result.
 
+Input-free readiness commands close stdin without writing or draining it. A fast
+command may already have exited when process creation resumes; that is not a
+failed payload exchange. Nonempty input still requires a successful drain, and
+closed-pipe errors still refuse it. `stdin_drained` stays false when no drain was
+needed. The offline qualification probe reports only fixed receipt-presence flags
+if an earlier refusal returns without `failure.json`; it neither invents a
+deadline receipt nor retries that case.
+
 No prompt, output, stderr excerpt, native event value, path, PID, argument,
 environment, credential or arbitrary exception text enters the progress object.
 The generic object contains no event details. A separate bounded

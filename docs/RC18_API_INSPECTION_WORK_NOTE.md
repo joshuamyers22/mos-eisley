@@ -193,10 +193,29 @@ SHA-256 metadata fields. Each value is checked against the retained reference
 document or controller file and matches exactly. No credential value is present
 in those fields. Following the existing `.gitleaksignore` convention, add only
 the three exact introducing-commit/file/rule/line fingerprints. Retain the failed
-scan and private metadata-only review. The final PR scope is thirteen documents/
+scan and private metadata-only review. Evidence revision `4872208` has thirteen documents/
 metadata files, including these narrow historical exceptions; no broad rule or
 product code changes. Required secret scanning and all exact-head CI must pass
 on the corrected revision before owner-reviewed normal merge. The full host gate
 above covers the unchanged product/evidence batch; later changes are only this
 exception list and work-note disclosure, checked by whitespace/link/binding
 validation and exact-head CI.
+
+## Owner hold and requested CI correction
+
+The owner explicitly keeps PR #399 open for further review at `4872208`; no
+merge approval or auto-merge is enabled. Its exact-head CI subsequently fails the
+offline native-progress probe: one error among 3975 source tests/17 skipped,
+with twelve other checks passing and the dependent quality check failing.
+The locally passing five-test module does not resolve that failure.
+
+The owner separately requests diagnosis, correction, affected checks and complete
+required CI, while retaining the review hold. This extends the PR beyond the
+original documentation-only evidence batch. The source correction, deterministic
+before/after reproducer, unchanged nonempty-input refusal and bounded probe
+diagnostics are documented in the [CI fix work note](NATIVE_PROGRESS_CI_FIX_WORK_NOTE.md).
+The old CI log cannot prove its exact scheduling history; the matching readiness
+race is reproduced through the full CLI and corrected without widening limits or
+repeating provider inference. A fresh host combined gate and exact-head CI cover
+this extended batch. Original signed rc.18 and its closed evidence remain
+unchanged, and publication/merge remain held.

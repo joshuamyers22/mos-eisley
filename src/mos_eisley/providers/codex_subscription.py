@@ -277,9 +277,13 @@ async def invoke(
     failure: NativeProcessError | None = None
     try:
         async with asyncio.timeout(timeout):
-            process.stdin.write(data)
-            await process.stdin.drain()
-            progress.stdin_drained = True
+            # Readiness commands send no input and may exit before this task
+            # resumes. Draining their already-closed pipe is a scheduling race,
+            # not a failed request write. Nonempty payloads must still drain.
+            if data:
+                process.stdin.write(data)
+                await process.stdin.drain()
+                progress.stdin_drained = True
             process.stdin.close()
             progress.phase = "output"
             stdout, stderr = await asyncio.gather(*readers)

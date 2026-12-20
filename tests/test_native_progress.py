@@ -136,6 +136,56 @@ class NativeProgressTests(unittest.IsolatedAsyncioTestCase):
     def configure(self, mode: str) -> None:
         (self.root / "mode").write_text(mode)
 
+    async def invoke_after_fast_exit(self, data: bytes) -> tuple[int, bytes, bytes]:
+        self.child.write_text(f"#!{sys.executable}\nprint('status-ready')\n")
+        start = asyncio.create_subprocess_exec
+
+        async def exited_before_resume(
+            program: str,
+            *args: str,
+            cwd: Path,
+            env: dict[str, str],
+            stdin: int,
+            stdout: int,
+            stderr: int,
+            start_new_session: bool,
+        ) -> asyncio.subprocess.Process:
+            process = await start(
+                program,
+                *args,
+                cwd=cwd,
+                env=env,
+                stdin=stdin,
+                stdout=stdout,
+                stderr=stderr,
+                start_new_session=start_new_session,
+            )
+            # A fast status command may exit before process creation resumes.
+            # Wait for that exact state rather than depending on scheduler timing.
+            self.assertEqual(await asyncio.wait_for(process.wait(), 3), 0)
+            return process
+
+        with patch("asyncio.create_subprocess_exec", side_effect=exited_before_resume):
+            return await invoke(self.child, (), self.root, data=data, timeout=2)
+
+    async def test_empty_input_accepts_fast_exit_without_draining_closed_pipe(
+        self,
+    ) -> None:
+        code, stdout, stderr = await self.invoke_after_fast_exit(b"")
+        self.assertEqual((code, stdout, stderr), (0, b"status-ready\n", b""))
+
+    async def test_nonempty_input_still_refuses_fast_exit_with_closed_pipe(
+        self,
+    ) -> None:
+        with self.assertRaises(NativeProcessError) as caught:
+            await self.invoke_after_fast_exit(b"must-be-drained")
+        self.assertEqual(caught.exception.process_reason, "exchange")
+        progress = caught.exception.progress
+        assert progress is not None
+        self.assertEqual(progress.phase, "input")
+        self.assertFalse(progress.stdin_drained)
+        self.assertTrue(progress.cleanup_completed)
+
     def assert_processes_stopped(self) -> None:
         pids = json.loads((self.root / "pids.json").read_text())
         for pid in pids.values():
