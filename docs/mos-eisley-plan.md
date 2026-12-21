@@ -12,6 +12,13 @@ and team-export examples throughout this design history. Current implementation
 status is tracked in
 `docs/ROADMAP.md`; planned modules and commands below are not availability claims.
 
+**Jarvis notebook integration, 2026-12-20 — planned:** [§33](#33-marimo-notebook-authoring-in-jarvis)
+and the [delivery plan](MARIMO_JARVIS_PROJECT_PLAN.md) add explicit native marimo
+authoring, isolated validation and approved publication into Jarvis's private
+research workspace. The existing `pure_python_v1` coding profile cannot admit
+native notebooks. This extension does not change that profile or claim a working
+marimo integration.
+
 **User clarification, 2026-09-13:** author, critic and judge are three distinct
 model assignments. The normal review workflow requires no additional human
 authorizer, observer or launch reviewer. The clarified role and implementation
@@ -6159,3 +6166,53 @@ IDs, cross-owner run IDs, stale targets, repeated requests and attempts to enlar
 permissions fail closed. Cancellation and uncertain outcomes remain visible across
 the boundary. Test with an inert external-client fixture before any credentialed
 Managed Agents run. No v3 feature or Managed Agents availability is claimed here.
+
+## 33. Marimo notebook authoring in Jarvis
+
+**User-directed plan extension, 2026-12-20 — planned; not implemented.**
+The [native notebook delivery plan](MARIMO_JARVIS_PROJECT_PLAN.md) defines
+MJI-001–006 and the joint contract with Jarvis's JPR-024–034. A researcher must
+be able to request a native notebook change, have Mos validate it in an isolated
+Jarvis-compatible runtime, publish only approved source to the private durable
+research checkout, and see the exact source and asserted result in marimo.
+
+The existing connected coding workflow supports `pure_python_v1`, whose import,
+decorator and top-level-statement restrictions reject native marimo files. Add a
+separately admitted notebook profile and qualify its worker; preserve existing
+pure-source behavior, protected tests, independent review, creator integration
+approval, spending limits and no-replay recovery. Extend brief/patch/worker
+validation, selected API/subscription routes, actual delivered guidance and
+execution receipts together. Structural notebook checks alone are not containment.
+
+Validate native cell structure/dataflow and deterministic results from synthetic
+inputs in a pinned runtime. Use clean staging and a revision/content-checked
+publication boundary; do not broadly disable the VCS broker's ambient-file checks.
+Support explicit new-file ownership and refuse concurrent browser changes. Bind
+the host/container path and UID 50000 access to the same private checkout, with
+runtime caches and environments outside the clean candidate source tree. Remote
+Mos usage needs an explicit synchronization design; workspace selection alone
+does not provide remote volume access.
+
+Jarvis owns marimo dependency locking, optional service/entrypoint, authenticated
+tunneled access, verified durable mount, health, supervision and rollback. Run
+`marimo edit --watch` to reflect external saves; retain stale-cell execution as
+an explicit researcher action initially. Preserve native cell dependencies,
+shared importable domain code and Jupyter operation. Pairing/MCP variable or UI
+inspection remains an optional separately qualified adapter.
+
+**Credential placement decision, 2026-12-20:** Jarvis JPR-035–039/ADR 0003 select
+an external research GitHub broker. Mos performs local candidate integration
+without GitHub credentials. Remote source publication is a separate, exact-action
+approved host-client request for a research branch/draft PR, with bounded metadata
+reads and durable uncertain-effect recovery. No token, signing key, agent socket,
+generic authenticated proxy or reusable broker-write session enters notebook/Mos
+execution. Local notebook acceptance does not establish remote publication.
+
+Exit gate: Mos edits one fixture notebook and shared transform; isolated checks,
+result assertions and existing review/integration pass; the mounted source and
+browser agree; save/reopen/restart pass. Invalid cell graphs, missing dependencies,
+failed assertions, stale/concurrent edits, wrong ownership, cancellation and lost
+acknowledgements fail safely. Later selected installed-release and GCP pilot
+evidence must cover host replacement/restore and compatible rollback. Component
+passes and synthetic results do not establish arbitrary-project or production
+effectiveness. This planning extension authorizes no paid call or cloud rollout.

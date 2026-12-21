@@ -1,5 +1,24 @@
 # Delivery roadmap
 
+**Native marimo notebooks in Jarvis, 2026-12-20 — planned; not implemented:**
+[Plan §33](mos-eisley-plan.md#33-marimo-notebook-authoring-in-jarvis) and the
+[cross-project delivery plan](MARIMO_JARVIS_PROJECT_PLAN.md) define MJI-001–006.
+First qualify a synthetic native notebook in a Jarvis-compatible runtime and a
+separate Mos notebook coding profile. Then qualify isolated candidate validation,
+revision-checked publication to the private mounted checkout, browser watch,
+cancellation/resume and operational recovery. Preserve `pure_python_v1` and the
+existing review, containment and spending controls. Jarvis's JPR-024–034 own its
+runtime/service/workspace work; neither project's component completion closes
+the shared acceptance gate. Pairing/MCP runtime inspection is a later optional
+adapter, not a prerequisite or an existing capability.
+
+**Research GitHub credential placement, 2026-12-20 — selected; not implemented:**
+Jarvis JPR-035–039 adds an external research credential broker. Mos will keep local
+integration separate from exact-content approved remote publication through an
+independently authenticated host client. No GitHub credentials or reusable broker
+write session are supplied to notebooks, Mos or workers. See the
+[notebook delivery contract](MARIMO_JARVIS_PROJECT_PLAN.md#shared-source-and-execution-contract).
+
 **Model-role clarification, user direction 2026-09-13:** the normal workflow assigns
 three distinct models to author, critic and judge. The user controls credentials,
 spending and machine authority; no additional human authorizer, observer or launch
